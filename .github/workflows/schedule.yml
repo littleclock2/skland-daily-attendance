@@ -3,7 +3,7 @@ name: attendance
 on:
   schedule:
     - cron: '17 16 * * *'
-    - cron: '57 2 3 12 *' # Temporary scheduled check
+    - cron: '5 3 3 12 *' # Temporary scheduled check
   workflow_dispatch:
   workflow_call:
     secrets:
